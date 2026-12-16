@@ -1,0 +1,9 @@
+# Entry-point dependencies for train_vggt_z.py / main_TAT.py
+# Install a CUDA build of PyTorch matching your GPU/driver first.
+torch
+numpy
+einops
+ema-pytorch
+matplotlib
+pandas
+tqdm

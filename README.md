@@ -48,3 +48,14 @@
 
 - 数据集、模型权重与检查点未上传至本仓库，需按原始数据与 VGGT 官方权重自行准备。
 - 本仓库仅包含已跑完的 VGGT 替换实验，不包含后续探索中的实验。
+
+## 运行准备
+
+```bash
+pip install -r requirements.txt
+```
+
+- VGGT 权重默认放在 `third_party/vggt_ckpt/model.pt`，也可用 `--vggt-checkpoint` 指定其他路径。
+- 数据根目录用 `--data-root` 指定（数据集未包含在本仓库中）。
+- 训练入口为 `train_vggt_z.py`，完整参数见 `python train_vggt_z.py --help`；默认总步数 400,000。
+- 注意：数据加载代码（`data/` 目录）未公开，克隆本仓库后入口暂时无法直接运行，需自行实现数据加载或联系作者获取。
